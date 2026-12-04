@@ -7,5 +7,6 @@
 //   outcome   'bought' | 'hated_on_menu' | 'not_on_menu' | 'sold_out' | 'too_expensive'
 // 回傳：要顯示在泡泡裡的那句話；不說話就回傳 null
 export function pickLine(customer, outcome) {
-  return null;
+  // 依購買結果，選客人包裡寫好的那一句台詞；沒有就不說話
+  return customer?.lines?.[outcome] ?? null;
 }
