@@ -1,0 +1,11 @@
+{
+  "name": "v5：v4 依盤點補足第 2～4 天缺貨（第 3 天鍋貼衝 30 份任務）",
+  "pack": "official",
+  "days": [
+    {"items": [{"name": "招牌鍋貼", "qty": 10, "price": 70}, {"name": "韭菜鍋貼", "qty": 6, "price": 70}, {"name": "紅茶", "qty": 10, "price": 25}], "promoCost": 0},
+    {"items": [{"name": "招牌鍋貼", "qty": 10, "price": 70}, {"name": "玉米鍋貼", "qty": 9, "price": 80}, {"name": "酸辣湯", "qty": 16, "price": 35}, {"name": "紅茶", "qty": 14, "price": 25}], "promoCost": 0},
+    {"items": [{"name": "招牌鍋貼", "qty": 26, "price": 70}, {"name": "韭菜鍋貼", "qty": 7, "price": 70}, {"name": "豆漿", "qty": 24, "price": 25}, {"name": "紅茶", "qty": 12, "price": 25}], "promoCost": 0},
+    {"items": [{"name": "招牌鍋貼", "qty": 14, "price": 70}, {"name": "韭菜鍋貼", "qty": 9, "price": 70}, {"name": "玉米鍋貼", "qty": 7, "price": 80}, {"name": "紅茶", "qty": 14, "price": 25}], "promoCost": 0},
+    {"items": [{"name": "招牌鍋貼", "qty": 16, "price": 70}, {"name": "韭菜鍋貼", "qty": 9, "price": 70}, {"name": "玉米鍋貼", "qty": 19, "price": 80}, {"name": "紅茶", "qty": 14, "price": 25}], "promoCost": 0}
+  ]
+}
