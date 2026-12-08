@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="一盤剛煎好的鍋貼">
+  <defs>
+    <radialGradient id="plate" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="80%" stop-color="#e8e4dc"/>
+      <stop offset="100%" stop-color="#c9c2b6"/>
+    </radialGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdf3dc"/>
+      <stop offset="55%" stop-color="#f5d9a0"/>
+      <stop offset="100%" stop-color="#c8742a"/>
+    </linearGradient>
+    <linearGradient id="crisp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d98b3a"/>
+      <stop offset="100%" stop-color="#8a4512"/>
+    </linearGradient>
+    <g id="g">
+    <path d="M-62 20 Q-60 -46 0 -52 Q60 -46 62 20 Z" fill="url(#skin)" stroke="#b5672a" stroke-width="2"/>
+    <path d="M-62 20 Q0 34 62 20 L58 30 Q0 44 -58 30 Z" fill="url(#crisp)"/>
+    <path d="M-36 -36 q6 10 12 0 M-12 -48 q6 10 12 0 M12 -48 q6 10 12 0 M36 -36 q-6 10 -12 0" fill="none" stroke="#e0b878" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  </defs>
+  <ellipse cx="300" cy="300" rx="270" ry="100" fill="#000" opacity="0.25"/>
+  <ellipse cx="300" cy="285" rx="265" ry="105" fill="url(#plate)"/>
+  <ellipse cx="300" cy="280" rx="215" ry="78" fill="none" stroke="#2dd4bf" stroke-width="4" opacity="0.6"/>
+  <use href="#g" transform="translate(170 280) rotate(-8)"/>
+  <use href="#g" transform="translate(255 270) rotate(-3)"/>
+  <use href="#g" transform="translate(340 270) rotate(3)"/>
+  <use href="#g" transform="translate(425 280) rotate(8)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.55">
+    <path d="M230 170 q-20 -30 0 -60 q20 -30 0 -60"/>
+    <path d="M300 160 q-20 -30 0 -60 q20 -30 0 -60"/>
+    <path d="M370 170 q-20 -30 0 -60 q20 -30 0 -60"/>
+  </g>
+</svg>
