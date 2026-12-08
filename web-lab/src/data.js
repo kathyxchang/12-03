@@ -9,9 +9,9 @@ export const brand = {
     '這是一個做到一半的鍋貼店經營遊戲：開局就能玩，但到處都怪怪的。你的任務不是學做遊戲，而是學會讓 AI 照你的規則修好它、幫你測試它，最後替你經營它。',
   cta: '看看課程主線',
   // 首頁主圖。把你的鍋貼照片放進 web-lab/public/images/，再把路徑填在這裡，
-  // 例如 '/images/my-gyoza.jpg'。留空字串就顯示預設插畫——不填也不會壞。
-  // 路徑要以 / 開頭，檔名建議用英文小寫。
-  heroImage: '/images/my-gyoza.svg',
+  // 例如 'images/my-gyoza.jpg'。留空字串就顯示預設插畫——不填也不會壞。
+  // 路徑開頭不要加 /（網站放在 GitHub Pages 子路徑時才讀得到），檔名建議用英文小寫。
+  heroImage: 'images/my-gyoza.svg',
 };
 
 export const courseModules = [
